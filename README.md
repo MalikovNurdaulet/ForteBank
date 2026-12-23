@@ -10,8 +10,8 @@
 > в **Excel**, **Power Query** и **IBM Cognos**.
 
 ---
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Excel-83E22B)
-## ![Excel](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Excel-83E22B) Excel
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+## ![Excel](https://img.shields.io/badge/Excel-83E22B) Excel
 
 | Формула | Назначение |
 |---|---|
