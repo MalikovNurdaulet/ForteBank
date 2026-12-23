@@ -10,7 +10,6 @@
 > в **Excel**, **Power Query** и **IBM Cognos**.
 
 ---
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ## ![Excel](https://img.shields.io/badge/Excel-83E22B) Excel
 
 | Формула | Назначение |
@@ -22,7 +21,20 @@
 
 
 
-# 🟠 PowerQuery
+## ![PowerQuery](https://img.shields.io/badge/PowerQuery-orange) PowerQuery
+
+| Формула | Назначение |
+|---|---|
+| Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
+Text.From(
+    if Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7) > 4
+    then 4
+    else Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7)
+) & "." & Date.ToText(Date.From([INSERTDATE]), "MM") | Добавляет недели |
+| =ВПР(A2;;3;0) | ВПР |
+| =СЦЕП("'";A2;"'";";") | для Cognos |
+| =СЦЕП("'";A2;"'";",") | для DBeaver |
+
 
 Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
 Text.From(
