@@ -38,23 +38,24 @@
   </span>
 </div>
 
+```text
+input = x
+print(x)
+```
 
-```console
-Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
-Text.From(
-    if Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7) > 4
-    then 4
-    else Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7)
-) & "." & Date.ToText(Date.From([INSERTDATE]), "MM")
-``` 
+```bash
+input = x
+print(x)
+```
 
-
-Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
-Text.From(
-    if Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7) > 4
-    then 4
-    else Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7)
-) & "." & Date.ToText(Date.From([INSERTDATE]), "MM")
+```cansole
+input = x
+print(x)
+```
+```python
+input = x
+print(x)
+```
 
 
 IBM Cognos
