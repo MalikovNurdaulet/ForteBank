@@ -31,6 +31,9 @@
 
 ```text
 Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
+```
+
+```text
 Date.StartOfMonth(Date.From([Дата платежа]))
 ```
 
@@ -53,5 +56,11 @@ Text.From(
 
 
 IBM Cognos
-(lower([Местоположения устройства]) like '%spotify%'
-or lower([Местоположения устройства]) like '%netflix%')
+## ![IBM Cognos](https://img.shields.io/badge/IBM-Cognos-blue) IBM Cognos
+
+| Формула | Назначение |
+|---|---|
+| lower([Местоположения устройства]) like '%spotify%' | Поиск like |
+| minimum ([C].[C_cashback].[RB_CASHBACK_CLIENTS].[INSERTDATE]) | Мин. Дата |
+| to_char ([C].[C_миб_платежи].[Платежи_в_МИБ].[START_DATE];'mm.yyyy') | MM.ГГГГ |
+
