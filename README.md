@@ -48,7 +48,7 @@ input = x
 print(x)
 ```
 
-```cansole
+```console
 input = x
 print(x)
 ```
