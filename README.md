@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Справочник полезных сниппетов для аналитика
+# 📊 Справочник полезных формул и скриптов для аналитика
 ### 
 **Репозиторий:** [MalikovNurdaulet/ForteBank](https://github.com/MalikovNurdaulet/ForteBank)
 </div>
@@ -10,8 +10,8 @@
 > в **Excel**, **Power Query** и **IBM Cognos**.
 
 ---
-
-## 📗 Excel
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Excel-83E22B)
+## ![Excel](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Excel-83E22B) Excel
 
 | Формула | Назначение |
 |---|---|
@@ -22,7 +22,7 @@
 
 
 
-# PowerQueru
+# 🟠 PowerQuery
 
 Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
 Text.From(
