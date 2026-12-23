@@ -61,4 +61,5 @@ Text.From(
 | lower([Местоположения устройства]) like '%spotify%' | Поиск like |
 | minimum([C].[C_cashback].[RB_CASHBACK_CLIENTS].[INSERTDATE]) | Мин. Дата |
 | to_char([C].[C_миб_платежи].[Платежи_в_МИБ].[START_DATE];'mm.yyyy') | MM.ГГГГ |
+| Case WHEN ([C].[C_dm_Transdoc_GP].[transdoc_twc].[column]) like '1%' then 'Something' ELSE 'не определено' END) | Условия |
 
