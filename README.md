@@ -52,10 +52,8 @@ Text.From(
 ) & "." & Date.ToText(Date.From([INSERTDATE]), "MM")
 ```
 
+---
 
-
-
-IBM Cognos
 ## ![IBM Cognos](https://img.shields.io/badge/IBM-Cognos-blue) IBM Cognos
 
 | Формула | Назначение |
