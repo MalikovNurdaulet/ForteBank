@@ -19,43 +19,37 @@
 | =СЦЕП("'";A2;"'";";") | для Cognos |
 | =СЦЕП("'";A2;"'";",") | для DBeaver |
 
-
+---
 
 ## ![PowerQuery](https://img.shields.io/badge/PowerQuery-orange) PowerQuery
 
-<div style="display:flex; gap:16px; align-items:flex-start;">
-  <pre style="flex:0 0 60%; background:#f5f5f5; padding:12px; border-radius:6px; overflow-x:auto;">
-<pre><code>Text.From(
-  if Number.RoundUp(Date.Day(d)/7) > 4
-  then 4
-  else Number.RoundUp(Date.Day(d)/7)
-) & "." & Date.ToText(d, "MM")</code></pre>
-  </pre>
-  <span style="flex:1; color:#6C6C6C;">
-    <b>Неделя + месяц</b><br>
-    Результат: <code>3.07</code> — третья неделя июля.
-    Используется для группировки по неделям.
-  </span>
-</div>
+### Преобразование дату в месяц
+| Вариант | Дата | Месяц |
+| --- |---|---|
+| 1 | 01.09.2026 00:03:52 | 09.2026|
+| 2 | 06.09.2026 00:03:52 | 01.09.2026 |
 
 ```text
-input = x
-print(x)
+Date.ToText(Date.From([Дата платежа]), "MM.yyyy")
+Date.StartOfMonth(Date.From([Дата платежа]))
 ```
 
-```bash
-input = x
-print(x)
+### Определение недели
+| Дни | Назначение |
+|---|---|
+| 1-7 | 1 неделя|
+| 8–14 | 2 неделя |
+| 15–21 | 3 неделя |
+| 22–31 | 4 неделя  |
+```text
+Text.From(
+    if Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7) > 4
+    then 4
+    else Number.RoundUp(Date.Day(Date.From([INSERTDATE])) / 7)
+) & "." & Date.ToText(Date.From([INSERTDATE]), "MM")
 ```
 
-```console
-input = x
-print(x)
-```
-```python
-input = x
-print(x)
-```
+
 
 
 IBM Cognos
